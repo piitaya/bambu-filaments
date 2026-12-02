@@ -34,6 +34,23 @@
     }
   },
   {
+    "id": "A00-A01",
+    "sku": "10301",
+    "material": "PLA",
+    "product": "PLA Basic",
+    "color_name": "Pumpkin Orange",
+    "color_hex": "FF9016FF",
+    "color_hexes": [
+      "FF9016FF"
+    ],
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
+    "integrations": {
+      "spoolman": "bambulab_pla_pumpkinorange_1000_175_n"
+    }
+  },
+  {
     "id": "A00-A1",
     "sku": "10301",
     "material": "PLA",
@@ -48,6 +65,23 @@
     "temp_max": 230,
     "integrations": {
       "spoolman": "bambulab_pla_pumpkinorange_1000_175_n"
+    }
+  },
+  {
+    "id": "A00-B0",
+    "sku": "10603",
+    "material": "PLA",
+    "product": "PLA Basic",
+    "color_name": "Cyan",
+    "color_hex": "0086D6FF",
+    "color_hexes": [
+      "0086D6FF"
+    ],
+    "weight": 1000,
+    "temp_min": 220,
+    "temp_max": 220,
+    "integrations": {
+      "spoolman": "bambulab_pla_cyan_1000_175_n"
     }
   },
   {
@@ -689,6 +723,23 @@
     }
   },
   {
+    "id": "A00-N00",
+    "sku": "10800",
+    "material": "PLA",
+    "product": "PLA Basic",
+    "color_name": "Brown",
+    "color_hex": "9D432CFF",
+    "color_hexes": [
+      "9D432CFF"
+    ],
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
+    "integrations": {
+      "spoolman": "bambulab_pla_brown_1000_175_n"
+    }
+  },
+  {
     "id": "A00-N1",
     "sku": "10802",
     "material": "PLA",
@@ -924,6 +975,23 @@
     "temp_max": 230,
     "integrations": {
       "spoolman": "bambulab_pla_maroonred_1000_175_n"
+    }
+  },
+  {
+    "id": "A00-R03",
+    "sku": "10204",
+    "material": "PLA",
+    "product": "PLA Basic",
+    "color_name": "Hot Pink",
+    "color_hex": "F5547CFF",
+    "color_hexes": [
+      "F5547CFF"
+    ],
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
+    "integrations": {
+      "spoolman": "bambulab_pla_hotpink_1000_175_n"
     }
   },
   {
@@ -1182,6 +1250,23 @@
     }
   },
   {
+    "id": "A01-B04",
+    "sku": "11601",
+    "material": "PLA",
+    "product": "PLA Matte",
+    "color_name": "Ice Blue",
+    "color_hex": "A3D8E1FF",
+    "color_hexes": [
+      "A3D8E1FF"
+    ],
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
+    "integrations": {
+      "spoolman": "bambulab_pla_matteiceblue_1000_175_n"
+    }
+  },
+  {
     "id": "A01-B06",
     "sku": "11602",
     "material": "PLA",
@@ -1404,6 +1489,23 @@
   },
   {
     "id": "A01-N0",
+    "sku": "11802",
+    "material": "PLA",
+    "product": "PLA Matte",
+    "color_name": "Dark Chocolate",
+    "color_hex": "4D3324FF",
+    "color_hexes": [
+      "4D3324FF"
+    ],
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
+    "integrations": {
+      "spoolman": "bambulab_pla_mattedarkchocolate_1000_175_n"
+    }
+  },
+  {
+    "id": "A01-N00",
     "sku": "11802",
     "material": "PLA",
     "product": "PLA Matte",
@@ -2416,6 +2518,23 @@
     }
   },
   {
+    "id": "A06-R00",
+    "sku": "13205",
+    "material": "PLA",
+    "product": "PLA Silk+",
+    "color_name": "Candy Red",
+    "color_hex": "D02727FF",
+    "color_hexes": [
+      "D02727FF"
+    ],
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 240,
+    "integrations": {
+      "spoolman": "bambulab_pla_silk+candyred_1000_175_n"
+    }
+  },
+  {
     "id": "A06-R01",
     "sku": "13206",
     "material": "PLA",
@@ -2608,9 +2727,9 @@
     "material": "PLA",
     "product": "PLA Marble",
     "color_name": "Red Granite",
-    "color_hex": "CC330AFF",
+    "color_hex": "AD4E38FF",
     "color_hexes": [
-      "CC330AFF"
+      "AD4E38FF"
     ],
     "weight": 1000,
     "temp_min": 190,
@@ -3568,7 +3687,7 @@
     "temp_min": 190,
     "temp_max": 240,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_litecyan_1000_175_n"
     }
   },
   {
@@ -3585,7 +3704,7 @@
     "temp_min": 190,
     "temp_max": 240,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_liteblue_1000_175_n"
     }
   },
   {
@@ -3602,7 +3721,7 @@
     "temp_min": 190,
     "temp_max": 240,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_litegray_1000_175_n"
     }
   },
   {
@@ -3653,7 +3772,7 @@
     "temp_min": 190,
     "temp_max": 240,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_liteblack_1000_175_n"
     }
   },
   {
@@ -3704,7 +3823,7 @@
     "temp_min": 190,
     "temp_max": 240,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_litered_1000_175_n"
     }
   },
   {
@@ -3721,7 +3840,7 @@
     "temp_min": 190,
     "temp_max": 240,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_litewhite_1000_175_n"
     }
   },
   {
@@ -3738,7 +3857,7 @@
     "temp_min": 190,
     "temp_max": 240,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_liteyellow_1000_175_n"
     }
   },
   {
@@ -3772,7 +3891,7 @@
     "temp_min": 190,
     "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_pureapricot_1000_175_n"
     }
   },
   {
@@ -3789,7 +3908,7 @@
     "temp_min": 190,
     "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_purebabyblue_1000_175_n"
     }
   },
   {
@@ -3806,7 +3925,7 @@
     "temp_min": 190,
     "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_pureabsoluteblack_1000_175_n"
     }
   },
   {
@@ -3823,7 +3942,7 @@
     "temp_min": 190,
     "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_puremilkypink_1000_175_n"
     }
   },
   {
@@ -3840,7 +3959,7 @@
     "temp_min": 190,
     "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_purewhite_1000_175_n"
     }
   },
   {
@@ -3853,11 +3972,11 @@
     "color_hexes": [
       "0090DAFF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_palettecyan_1000_175_n"
     }
   },
   {
@@ -3870,11 +3989,11 @@
     "color_hexes": [
       "000000FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_palettekey_1000_175_n"
     }
   },
   {
@@ -3887,11 +4006,11 @@
     "color_hexes": [
       "E24585FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_palettemagenta_1000_175_n"
     }
   },
   {
@@ -3904,11 +4023,11 @@
     "color_hexes": [
       "FFFFFFFF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_palettewhite_1000_175_n"
     }
   },
   {
@@ -3921,11 +4040,11 @@
     "color_hexes": [
       "FCE300FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 190,
+    "temp_max": 230,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_pla_paletteyellow_1000_175_n"
     }
   },
   {
@@ -4458,7 +4577,7 @@
   {
     "id": "B02-W0",
     "sku": "46100",
-    "material": "ASA Aero",
+    "material": "ASA-AERO",
     "product": "ASA Aero",
     "color_name": "White",
     "color_hex": "F5F1DDFF",
@@ -5625,7 +5744,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_mattebabyblue_1000_175_n"
     }
   },
   {
@@ -5693,7 +5812,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_mattegray_1000_175_n"
     }
   },
   {
@@ -5710,7 +5829,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_mattelime_1000_175_n"
     }
   },
   {
@@ -5727,7 +5846,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_matteavocadogreen_1000_175_n"
     }
   },
   {
@@ -5744,7 +5863,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_matteblack_1000_175_n"
     }
   },
   {
@@ -5778,7 +5897,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_mattepink_1000_175_n"
     }
   },
   {
@@ -5812,7 +5931,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_matteviolet_1000_175_n"
     }
   },
   {
@@ -5863,7 +5982,7 @@
     "temp_min": 230,
     "temp_max": 260,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_petg_mattewhite_1000_175_n"
     }
   },
   {
@@ -5986,6 +6105,23 @@
     }
   },
   {
+    "id": "N03-K0",
+    "sku": "70100",
+    "material": "PA-CF",
+    "product": "PA-CF",
+    "color_name": "Black",
+    "color_hex": "000000FF",
+    "color_hexes": [
+      "000000FF"
+    ],
+    "weight": 500,
+    "temp_min": 270,
+    "temp_max": 280,
+    "integrations": {
+      "spoolman": null
+    }
+  },
+  {
     "id": "N04-K0",
     "sku": "70100",
     "material": "PA-CF",
@@ -6073,7 +6209,7 @@
   {
     "id": "N08-D1",
     "sku": "72103",
-    "material": "PA-GF",
+    "material": "PA6-GF",
     "product": "PA6-GF",
     "color_name": "Gray",
     "color_hex": "353533FF",
@@ -6183,8 +6319,8 @@
       "FFFFFFFF"
     ],
     "weight": 250,
-    "temp_min": 190,
-    "temp_max": 230,
+    "temp_min": 220,
+    "temp_max": 220,
     "integrations": {
       "spoolman": null
     }
@@ -6847,11 +6983,11 @@
     "color_hexes": [
       "FFA06AFF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_mandarinorange_1000_285_n"
     }
   },
   {
@@ -6864,11 +7000,11 @@
     "color_hexes": [
       "00A3E1FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_cyan_1000_285_n"
     }
   },
   {
@@ -6881,11 +7017,11 @@
     "color_hexes": [
       "617354FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_darkgreen_1000_285_n"
     }
   },
   {
@@ -6898,11 +7034,11 @@
     "color_hexes": [
       "7CCC6CFF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_grassgreen_1000_285_n"
     }
   },
   {
@@ -6915,11 +7051,11 @@
     "color_hexes": [
       "000000FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_black_1000_285_n"
     }
   },
   {
@@ -6932,11 +7068,11 @@
     "color_hexes": [
       "AD96DCFF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_purple_1000_285_n"
     }
   },
   {
@@ -6949,11 +7085,11 @@
     "color_hexes": [
       "FABBCBFF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_pink_1000_285_n"
     }
   },
   {
@@ -6966,11 +7102,11 @@
     "color_hexes": [
       "E4002BFF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_red_1000_285_n"
     }
   },
   {
@@ -6983,11 +7119,11 @@
     "color_hexes": [
       "FBDB65FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_lemonyellow_1000_285_n"
     }
   },
   {
@@ -7000,11 +7136,11 @@
     "color_hexes": [
       "F1E6B2FF"
     ],
-    "weight": null,
-    "temp_min": null,
-    "temp_max": null,
+    "weight": 1000,
+    "temp_min": 200,
+    "temp_max": 250,
     "integrations": {
-      "spoolman": null
+      "spoolman": "bambulab_tpu-75a_darkivory_1000_285_n"
     }
   }
 ]

@@ -34,10 +34,13 @@ MATERIAL_MAP = {
     "PLA-CF": ("PLA-CF", "", ""),
     "PLA Silk": ("PLA", "Silk ", ""),
     "PLA Aero": ("PLA", "Aero ", ""),
-    "PLA Lite": None,
+    "PLA Lite": ("PLA", "Lite ", ""),
+    "PLA Pure": ("PLA", "Pure ", ""),
+    "PLA Palette": ("PLA", "Palette ", ""),
     "PLA Tough": None,
     "PETG Basic": ("PETG", "", ""),
     "PETG HF": ("PETG", "HF ", ""),
+    "PETG Matte": ("PETG", "Matte ", ""),
     "PETG Translucent": ("PETG", "", ""),
     "PETG-CF": ("PETG-CF", "", ""),
     "ABS": ("ABS", "", ""),
@@ -51,6 +54,7 @@ MATERIAL_MAP = {
     "TPU 85A": ("TPU-85A", "", ""),
     "TPU 90A": ("TPU-90A", "", ""),
     "TPU 95A": None,
+    "TPU 75A (2.85mm)": ("TPU-75A", "", ""),
     "TPU 95A HF": ("TPU-95A", "HF ", ""),
     "PAHT-CF": ("PAHT-CF", "", ""),
     "PET-CF": ("PET-CF", "", ""),
@@ -370,6 +374,8 @@ def build_display_name(section: str, color: str) -> str:
     _, prefix, suffix = config
     if section in SUPPORT_NO_COLOR:
         return prefix.strip()
+    if prefix and color.startswith(prefix):
+        prefix = ""
     return f"{prefix}{color}{suffix}"
 
 
@@ -419,7 +425,11 @@ def find_spoolman_match(
     # mixes 6 and 8-char.
     if bambu_hex:
         bambu_rgb = bambu_hex.lower()[:6]
-        hits = [c for c in candidates if (c.get("color_hex") or "").lower()[:6] == bambu_rgb]
+        prefix = config[1]
+        hits = [
+            c for c in candidates
+            if (c.get("color_hex") or "").lower()[:6] == bambu_rgb and c["name"].startswith(prefix)
+        ]
         if len(hits) == 1:
             return _found(hits[0])
 
